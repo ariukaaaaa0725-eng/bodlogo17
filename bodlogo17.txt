@@ -1,0 +1,14 @@
+def create_number_string(n):
+    return ' '.join(str(i) for i in range(n + 1))
+n1 = 4
+print("Input:")
+print(n1)
+print("Output:")
+print(create_number_string(n1))
+
+print()
+n2 = 15
+print("Input:")
+print(n2)
+print("Output:")
+print(create_number_string(n2))
